@@ -1,0 +1,15 @@
+{
+  "name": "rust-font-engine",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "rust_font_engine_bg.wasm",
+    "rust_font_engine.js",
+    "rust_font_engine.d.ts"
+  ],
+  "main": "rust_font_engine.js",
+  "types": "rust_font_engine.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
